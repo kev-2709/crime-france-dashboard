@@ -106,4 +106,4 @@ The app opens at http://localhost:8501. To test the data loading alone, run `pyt
 2. On https://share.streamlit.io, create a new app and choose the repository, the branch and `app.py` as main file.
 3. Deploy. The app link is the public URL.
 
-Deployed app: TODO (add the link).
+Deployed app: https://crime-france-dashboard.streamlit.app/
